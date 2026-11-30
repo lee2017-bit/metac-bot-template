@@ -4,7 +4,7 @@ on:
   workflow_dispatch:
     inputs:
       script:
-        description: "tournament_probe.py (leaderboards + question scores) or tournament_probe2.py"
+        description: "tournament_probe.py (leaderboards + question scores), tournament_probe2.py (past rounds) or minibench_scan.py (new MiniBench round)"
         default: tournament_probe2.py
 
 concurrency:
@@ -26,7 +26,7 @@ jobs:
       - run: pip install -q requests
       - run: |
           case "$PROBE_SCRIPT" in
-            tournament_probe.py|tournament_probe2.py) python "tools/$PROBE_SCRIPT" ;;
+            tournament_probe.py|tournament_probe2.py|minibench_scan.py) python "tools/$PROBE_SCRIPT" ;;
             *) echo "unknown script"; exit 1 ;;
           esac
         env:
