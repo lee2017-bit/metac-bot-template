@@ -82,9 +82,9 @@ jobs:
           FORECAST_ENSEMBLE_OC: "moonshotai/Kimi-K3:3"
           RESEARCH_MODEL_OC: zai-org/GLM-5.3
           PARSER_MODEL_OC: zai-org/GLM-5.3-Flash
-          SPEND_CAP_USD_OC: "78" # live posting (user 11/27: raised from 70). Total Nebius stays <= $95 billed: billed so far $37.82 (balance $90.50 on 11/27), and the ledger counts high, so 78 - 21.2 offset = $56.8 counted <= $57 left
+          SPEND_CAP_USD_OC: "115" # live posting. User 12/5: run to 1/6 and raise the cap. Nebius billed $49.47 so far (balance $78.56 on 12/5, auto top-up unknown); the ledger counts ~17% high (counted $14.00 vs billed +$11.65 since 11/27), so 115 - 21.2 offset - 14.0 used = ~$80 counted = ~$66 billed more, leaving ~$12 of the balance
           RUN_CAP_USD_OC: "8"
-          LLM_KEY_EXPIRES_OC: "2026-12-24T00:00:00Z"
+          LLM_KEY_EXPIRES_OC: "2027-01-06T00:00:00Z" # = Fall forecasting end (user 12/5: extend from 12/24)
           SPEND_OFFSET_USD_OC: "21.2" # Test Bot runs outside the ledger (11/19): 4.49 + 5.38 + 1.4 timeouts + 4.87 + 4.94
           # MiniBench keeps Claude after 11/28 (user decision 11/25; Max credit $100 until
           # 12/25 13:37 KST). The bot runs once per tournament; the MiniBench run uses
